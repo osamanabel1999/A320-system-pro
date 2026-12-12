@@ -2,8 +2,11 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_pdf_viewer.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'a320_layout_model.dart';
 export 'a320_layout_model.dart';
 
@@ -84,21 +87,18 @@ class _A320LayoutWidgetState extends State<A320LayoutWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: FlutterFlowPdfViewer(
-                  assetPath: 'assets/pdfs/A320_layout.pdf',
-                  width: double.infinity,
-                  height: double.infinity,
-                  horizontalScroll: false,
-                ),
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: FlutterFlowPdfViewer(
+                assetPath: 'assets/pdfs/A320_layout.pdf',
+                width: double.infinity,
+                height: double.infinity,
+                horizontalScroll: false,
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

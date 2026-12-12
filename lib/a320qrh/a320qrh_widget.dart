@@ -1,11 +1,13 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'a320qrh_model.dart';
 export 'a320qrh_model.dart';
 
@@ -86,132 +88,122 @@ class _A320qrhWidgetState extends State<A320qrhWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.A320ProcedureMenuWidget(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.A320ProcedureMenuWidget(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onEmergencyEvacuation: () async {
-                      FFAppState().AbnormalProcedure = 1;
-                      safeSetState(() {});
+                  onEmergencyEvacuation: () async {
+                    FFAppState().AbnormalProcedure = 1;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEmergencyDescent: () async {
-                      FFAppState().AbnormalProcedure = 2;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEmergencyDescent: () async {
+                    FFAppState().AbnormalProcedure = 2;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onSmokeProcedure: () async {
-                      FFAppState().AbnormalProcedure = 3;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onSmokeProcedure: () async {
+                    FFAppState().AbnormalProcedure = 3;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEmerElecProcedure: () async {
-                      FFAppState().AbnormalProcedure = 4;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEmerElecProcedure: () async {
+                    FFAppState().AbnormalProcedure = 4;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEngineStartProblems: () async {
-                      FFAppState().AbnormalProcedure = 5;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEngineStartProblems: () async {
+                    FFAppState().AbnormalProcedure = 5;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEngineFailureOnTakeoff: () async {
-                      FFAppState().AbnormalProcedure = 6;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEngineFailureOnTakeoff: () async {
+                    FFAppState().AbnormalProcedure = 6;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEngineFailureInCruise: () async {
-                      FFAppState().AbnormalProcedure = 7;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEngineFailureInCruise: () async {
+                    FFAppState().AbnormalProcedure = 7;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onDualEngineFailure: () async {
-                      FFAppState().AbnormalProcedure = 8;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onDualEngineFailure: () async {
+                    FFAppState().AbnormalProcedure = 8;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onAdrIrFault: () async {
-                      FFAppState().AbnormalProcedure = 9;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onAdrIrFault: () async {
+                    FFAppState().AbnormalProcedure = 9;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onSlatsFlapsJammed: () async {
-                      FFAppState().AbnormalProcedure = 10;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onSlatsFlapsJammed: () async {
+                    FFAppState().AbnormalProcedure = 10;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onDualHydGYFailure: () async {
-                      FFAppState().AbnormalProcedure = 11;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onDualHydGYFailure: () async {
+                    FFAppState().AbnormalProcedure = 11;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onDualHydGBFailure: () async {
-                      FFAppState().AbnormalProcedure = 12;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onDualHydGBFailure: () async {
+                    FFAppState().AbnormalProcedure = 12;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onDualHydBYFailure: () async {
-                      FFAppState().AbnormalProcedure = 13;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onDualHydBYFailure: () async {
+                    FFAppState().AbnormalProcedure = 13;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onRejectedTakeOff: () async {
-                      FFAppState().AbnormalProcedure = 14;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onRejectedTakeOff: () async {
+                    FFAppState().AbnormalProcedure = 14;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onOverweightLanding: () async {
-                      FFAppState().AbnormalProcedure = 15;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onOverweightLanding: () async {
+                    FFAppState().AbnormalProcedure = 15;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEcamProcedureInFlight: () async {
-                      FFAppState().AbnormalProcedure = 16;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEcamProcedureInFlight: () async {
+                    FFAppState().AbnormalProcedure = 16;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                    onEcamProcedureOnGround: () async {
-                      FFAppState().AbnormalProcedure = 17;
-                      safeSetState(() {});
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
+                  onEcamProcedureOnGround: () async {
+                    FFAppState().AbnormalProcedure = 17;
+                    safeSetState(() {});
 
-                      context.pushNamed(AbnormalProcedureviewWidget.routeName);
-                    },
-                  ),
+                    context.pushNamed(AbnormalProcedureviewWidget.routeName);
+                  },
                 ),
               ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/8460472732',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/8136084814',
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

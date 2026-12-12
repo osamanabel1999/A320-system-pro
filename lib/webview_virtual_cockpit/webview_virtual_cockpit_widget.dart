@@ -3,8 +3,11 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_web_view.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'webview_virtual_cockpit_model.dart';
 export 'webview_virtual_cockpit_model.dart';
 
@@ -87,30 +90,27 @@ class _WebviewVirtualCockpitWidgetState
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: FlutterFlowWebView(
-                  content: 'https://airbus.xebra.tech',
-                  bypass: false,
-                  width: MediaQuery.sizeOf(context).width * 1.0,
-                  height: MediaQuery.sizeOf(context).height * 1.0,
-                  verticalScroll: false,
-                  horizontalScroll: false,
-                ),
-              ),
-              FlutterFlowAdBanner(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: FlutterFlowWebView(
+                content: 'https://airbus.xebra.tech',
+                bypass: false,
                 width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/8460472732',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/8136084814',
+                height: MediaQuery.sizeOf(context).height * 1.0,
+                verticalScroll: false,
+                horizontalScroll: false,
               ),
-            ],
-          ),
+            ),
+            FlutterFlowAdBanner(
+              width: MediaQuery.sizeOf(context).width * 1.0,
+              height: 50.0,
+              showsTestAd: false,
+              iOSAdUnitID: 'ca-app-pub-7880697829268273/8460472732',
+              androidAdUnitID: 'ca-app-pub-7880697829268273/8136084814',
+            ),
+          ],
         ),
       ),
     );

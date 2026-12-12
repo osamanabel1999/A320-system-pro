@@ -1,9 +1,12 @@
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'pdfsys_model.dart';
 export 'pdfsys_model.dart';
 
@@ -84,25 +87,22 @@ class _PdfsysWidgetState extends State<PdfsysWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.EfbPdfViewerWidget(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.EfbPdfViewerWidget(
-                    width: double.infinity,
-                    height: double.infinity,
-                    pdfUrl:
-                        'https://osamanabel1999.github.io/App-assets/A320%20SYS.pdf',
-                  ),
+                  pdfUrl:
+                      'https://osamanabel1999.github.io/App-assets/A320%20SYS.pdf',
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

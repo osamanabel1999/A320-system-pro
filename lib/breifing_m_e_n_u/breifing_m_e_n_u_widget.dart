@@ -1,11 +1,13 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'breifing_m_e_n_u_model.dart';
 export 'breifing_m_e_n_u_model.dart';
 
@@ -86,36 +88,26 @@ class _BreifingMENUWidgetState extends State<BreifingMENUWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.FlightBriefingsWidget(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.FlightBriefingsWidget(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onTakeoffBriefTap: () async {
-                      context.pushNamed(BreifTOWidget.routeName);
-                    },
-                    onLandingBriefTap: () async {
-                      context.pushNamed(BreifLDGWidget.routeName);
-                    },
-                  ),
+                  onTakeoffBriefTap: () async {
+                    context.pushNamed(BreifTOWidget.routeName);
+                  },
+                  onLandingBriefTap: () async {
+                    context.pushNamed(BreifLDGWidget.routeName);
+                  },
                 ),
               ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: false,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/8460472732',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/8136084814',
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
