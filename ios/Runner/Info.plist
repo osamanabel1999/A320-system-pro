@@ -91,6 +91,12 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app may access your photo library if you choose to attach a screenshot when contacting support.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>This app may access your camera if you choose to capture a screenshot or image for technical support inquiries.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This app does not actively track your location; this permission is included only for standard system framework compatibility.</string>
 
 </dict>
 </plist>
